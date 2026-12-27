@@ -1,0 +1,21 @@
+
+{
+  "name": "syntecxhub-product-crud-api",
+  "version": "1.0.0",
+  "description": "Product CRUD REST API for Syntecxhub Backend Development Internship",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "mongoose",
+    "product-crud-api"
+  ],
+  "author": "Ashish Chaturvedi",
+  "license": "ISC"
+}
